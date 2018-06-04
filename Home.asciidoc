@@ -1,0 +1,29 @@
+# Welcome
+
+This is the starting page of the junit-tests project. The intention of the project is to be used as an introduction to java testing with junit and (power)mockito.
+
+## Why testing?
+
+* As a programmer, i want to be proud of my program. I want to be able to prove that it works.
+* If i write (unit) tests, i find errors much earlier.
+* If errors are found in the (waterfall) testing phase, this leads to delays and thence to higher costs.
+* If errors are found after release in productive code, this leads to an additional rollout, discontent of the users, and, depending on the error, revenue loss.
+* I can use tests in test driven development to describe how i want the software to behave and then code it accordingly.
+* I can use tests as a kind of documentation of the current state of the software.
+* I can use tests as a baseline of software behavior before refactoring or adding of new features.
+
+## JUnit
+
+http://junit.org[JUnit] is a framework for writing tests for java. Currently, the latest version is JUnit5. This project still uses JUnit4.
+
+JUnit makes it easy to set up the preconditions of a test, invoke methods of classes to be tested, and assert values of classes and properties. There are basic asserts in JUnit, for more sophisticated ones look at the http://hamcrest.org[hamcrest] library.
+
+If you want to verify method invocations on interface objects and spies, you can do so with JUnit, too.
+
+## Mockito
+In real life, everything is complicated, but tests need to be simple because else noone could understand them. Setting up tests inside an infrastructure can be very time consuming and the you don't know whether you really test you class or the classes of the surrounding infrastructure. E.g., in order to write unit tests of a servlet with pure JUnit, you have to write your own implementations of HttpServletRequest, HttpServletResponse, ServletContext, etc.
+Here come mocking frameworks to the rescue. One of these is http://site.mockito.org[mockito].
+With a single annotation or method call you can create a *mock* implementation of an interface or a non final class.
+Then you can train the behavior of this mock to create the situations you want to test.
+
+If you want to mock static methods, constructors or static classes, you need http://powermock.github.io[powermockito].
